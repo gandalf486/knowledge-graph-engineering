@@ -1,0 +1,32 @@
+version: '3.8'
+services:
+  ingestion_service:
+    build: ../ingestion_service
+    ports:
+      - "8001:8000"
+  ontology_service:
+    build: ../ontology_service
+    ports:
+      - "8000:8000"
+  entity_extraction:
+    build: ../entity_extraction
+    ports:
+      - "8002:8000"
+  embedding_service:
+    build: ../embedding_service
+    ports:
+      - "8003:8000"
+  graph_service:
+    build: ../graph_service
+    ports:
+      - "8004:8000"
+  retrieval_orchestrator:
+    build: ../retrieval_orchestrator
+    ports:
+      - "8005:8000"
+  frontend:
+    build: ../frontend
+    ports:
+      - "3000:3000"
+    stdin_open: true
+    tty: true

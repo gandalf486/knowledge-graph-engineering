@@ -1,0 +1,17 @@
+# requirements.txt (root)
+
+# This file lists the core dependencies for the Agentic Graph RAG platform.
+# Each service also has its own requirements.txt for service-specific dependencies.
+
+fastapi
+uvicorn
+openai
+spacy
+aiohttp
+redis
+aioredis
+neo4j
+pika
+pdfplumber
+presidio-analyzer
+presidio-anonymizer
